@@ -62,3 +62,4 @@ Make a per-game profile from day one instead of editing global settings. It take
 Lossless Scaling is a third-party application for Windows. Game titles, graphics drivers, and display hardware are the property of their respective owners. Feature behavior and available options can change between releases of the tool.
 
 <!-- m:79c357c578 -->
+
